@@ -1,4 +1,4 @@
->🚀最后更新时间: 2026-12-21 09:24:39
+>🚀最后更新时间: 2026-12-21 10:50:43
 
 # Tolink 免费 V2Ray 订阅（v2rayN / v2rayNG）
 
@@ -17,7 +17,7 @@
 >🚀免费V2Ray订阅链接（v2rayN / v2rayNG 通用，Clash、小火箭也能导入）
 
 ```
-https://hgU52b.tosslk.xyz/99da4a4b9bd0a786fb9f4173c027ea1d
+https://RN3YZU.tosslk.xyz/e2feaee2aee5655b44ca058041df5723
 ```
 
 ## v2rayN 导入订阅（Windows / macOS / Linux）
